@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Wallet } from "lucide-react";
 
 export default function HomePage() {
   return (
@@ -7,8 +8,14 @@ export default function HomePage() {
         <div className="inline-flex items-center rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium text-muted-foreground">
           Curso NoCodeBR · Claude Code
         </div>
+        <span
+          aria-hidden
+          className="flex size-16 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-lg"
+        >
+          <Wallet className="size-8" />
+        </span>
         <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">
-          FinançasPessoais <span className="text-primary">App</span>
+          Rotinas <span className="text-primary">Financeiras</span>
         </h1>
         <p className="text-balance text-muted-foreground">
           Organize suas receitas e despesas, acompanhe seu saldo mensal e veja

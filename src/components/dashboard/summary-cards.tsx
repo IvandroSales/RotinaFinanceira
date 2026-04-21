@@ -59,7 +59,7 @@ export function SummaryCards({ income, expense }: Props) {
           <CardTitle
             className={cn(
               "text-3xl font-semibold",
-              balancePositive ? "text-foreground" : "text-destructive",
+              balancePositive ? "text-primary" : "text-destructive",
             )}
           >
             {formatCurrency(balance)}

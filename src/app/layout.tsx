@@ -3,7 +3,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "FinançasPessoais App",
+  title: "Rotinas Financeiras",
   description:
     "Gestão de finanças pessoais: registre receitas e despesas, acompanhe seu saldo mensal e visualize gastos por categoria.",
 };
